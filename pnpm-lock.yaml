@@ -58,8 +58,8 @@ catalogs:
       specifier: 7.0.1
       version: 7.0.1
     cborg:
-      specifier: 6.2.1
-      version: 6.2.1
+      specifier: 7.0.0
+      version: 7.0.0
     commander:
       specifier: 14.0.3
       version: 14.0.3
@@ -202,7 +202,7 @@ importers:
         version: 8.20.0
       cborg:
         specifier: 'catalog:'
-        version: 6.2.1
+        version: 7.0.0
       multiformats:
         specifier: 'catalog:'
         version: 14.0.5
@@ -1492,6 +1492,10 @@ packages:
 
   cborg@6.2.1:
     resolution: {integrity: sha512-DwiF3Jd5RW6kJuTQMzQb/sdZD03utp15EcQNOMTvE/ZYCdDPzETsGOY5lj8imKxbsEuYvOzcMSiKLiT4C2/2Lw==}
+    hasBin: true
+
+  cborg@7.0.0:
+    resolution: {integrity: sha512-YYXJ+ozY26INm46oz2P+iOww/LhrfgPz2CuHaskDcitt0rKyh6LlWhNCfMlxxcdD+k7m0TspkRvcPPXAGYzZ8w==}
     hasBin: true
 
   chai@6.3.0:
@@ -3509,6 +3513,8 @@ snapshots:
   cborg@5.1.11: {}
 
   cborg@6.2.1: {}
+
+  cborg@7.0.0: {}
 
   chai@6.3.0: {}
 

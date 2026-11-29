@@ -24,7 +24,7 @@ catalog:
   "@sinclair/typebox": 0.34.52
   enhanced-resolve: 5.18.3
   esbuild: 0.25.12
-  commander: 14.0.3
+  commander: 15.1.0
   "@ipld/car": 5.4.6
   "@ipld/dag-pb": 4.2.0
   "@ipld/dag-cbor": 10.0.2

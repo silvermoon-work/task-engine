@@ -25,8 +25,8 @@ catalogs:
       specifier: 8.0.9
       version: 8.0.9
     '@ipld/car':
-      specifier: 5.4.6
-      version: 5.4.6
+      specifier: 6.2.1
+      version: 6.2.1
     '@ipld/dag-cbor':
       specifier: 10.0.2
       version: 10.0.2
@@ -245,7 +245,7 @@ importers:
     devDependencies:
       '@ipld/car':
         specifier: 'catalog:'
-        version: 5.4.6
+        version: 6.2.1
       ipfs-unixfs-importer:
         specifier: 'catalog:'
         version: 17.1.1(supports-color@10.2.2)
@@ -273,7 +273,7 @@ importers:
     dependencies:
       '@ipld/car':
         specifier: 'catalog:'
-        version: 5.4.6
+        version: 6.2.1
       '@ipld/dag-cbor':
         specifier: 'catalog:'
         version: 10.0.2
@@ -334,7 +334,7 @@ importers:
     dependencies:
       '@ipld/car':
         specifier: 'catalog:'
-        version: 5.4.6
+        version: 6.2.1
       '@ipld/dag-pb':
         specifier: 'catalog:'
         version: 4.2.0
@@ -1040,12 +1040,15 @@ packages:
     resolution: {integrity: sha512-bV0Tgo9K4hfPCek+aMAn81RppFKv2ySDQeMoSZuvTASywNTnVJCArCZE2FWqpvIatKu7VMRLWlR1EazvVhDyhQ==}
     engines: {node: '>=18.18'}
 
-  '@ipld/car@5.4.6':
-    resolution: {integrity: sha512-f1Iyb9ci8B/TGCyjAuSQ6BOLiy2u8en7rB+SumbyweqXDu3gxYJwYbGzoposKjOzc4CeGlkEbwEw8REoekYAKQ==}
+  '@ipld/car@6.2.1':
+    resolution: {integrity: sha512-F6vrUrVeAHNdWC53d5T0ZtzUcM7gQa+9sQZ1MiY71jlz1Af8hK+iqsu4qdLFqDIGnyI+MdMnTX0LOJf6thkWGw==}
     engines: {node: '>=16.0.0', npm: '>=7.0.0'}
 
   '@ipld/dag-cbor@10.0.2':
     resolution: {integrity: sha512-1eCD4YMTlkx5i36oQUmeAojLS/wu+XCd1Gs31BA0afk0TaVkhnyMofIAT/pi0wV3HS3/G7QSN/1NibhiksMyZQ==}
+
+  '@ipld/dag-cbor@11.0.0':
+    resolution: {integrity: sha512-acQ7PkMIvGvEiMr+Fksl1sLgJKXrTiaKWAEmH1OJZKXwPGttuX5W1evOmH89jyF57yzE7/UqGM/pT05bB3348w==}
 
   '@ipld/dag-cbor@9.2.7':
     resolution: {integrity: sha512-ZmfXmElRWATr+hoUTSAOr6HUcjVhOcNHDqgczc76qte2DHHFEK0ZhNzUcdTDQhF/VSIvf2ioaRTRLWwLc83sNw==}
@@ -1492,6 +1495,10 @@ packages:
 
   cborg@6.2.1:
     resolution: {integrity: sha512-DwiF3Jd5RW6kJuTQMzQb/sdZD03utp15EcQNOMTvE/ZYCdDPzETsGOY5lj8imKxbsEuYvOzcMSiKLiT4C2/2Lw==}
+    hasBin: true
+
+  cborg@7.0.0:
+    resolution: {integrity: sha512-YYXJ+ozY26INm46oz2P+iOww/LhrfgPz2CuHaskDcitt0rKyh6LlWhNCfMlxxcdD+k7m0TspkRvcPPXAGYzZ8w==}
     hasBin: true
 
   chai@6.3.0:
@@ -2945,16 +2952,21 @@ snapshots:
 
   '@humanwhocodes/retry@0.4.3': {}
 
-  '@ipld/car@5.4.6':
+  '@ipld/car@6.2.1':
     dependencies:
-      '@ipld/dag-cbor': 10.0.2
-      cborg: 5.1.11
+      '@ipld/dag-cbor': 11.0.0
+      cborg: 7.0.0
       multiformats: 14.0.5
       varint: 6.0.0
 
   '@ipld/dag-cbor@10.0.2':
     dependencies:
       cborg: 6.2.1
+      multiformats: 14.0.5
+
+  '@ipld/dag-cbor@11.0.0':
+    dependencies:
+      cborg: 7.0.0
       multiformats: 14.0.5
 
   '@ipld/dag-cbor@9.2.7':
@@ -3509,6 +3521,8 @@ snapshots:
   cborg@5.1.11: {}
 
   cborg@6.2.1: {}
+
+  cborg@7.0.0: {}
 
   chai@6.3.0: {}
 
